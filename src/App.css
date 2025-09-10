@@ -1,0 +1,1008 @@
+@font-face {
+    font-family: Gilroy;
+    src: url('/public/assets/fonts/Gilroy-Regular.ttf');
+}
+@font-face {
+    font-family: GilroyBold;
+    src: url('/public/assets/fonts/Gilroy-Bold.ttf');
+}
+img{
+    pointer-events: none;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy';
+}
+*::selection{
+    color: white;
+    background-color: black;
+}
+body{
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.navbar-container {
+    padding: 1rem 3rem;
+}
+
+.navbar-container .nav-items {
+    padding: 1.5rem;
+}
+
+/* LOGIN PAGE CSS */
+
+.login-form-container {
+    padding: 2.5rem;
+}
+
+.login-form > * + * {
+    margin-top: 2rem;
+}
+
+.modal-title {
+    margin-bottom: 1.5rem;
+}
+
+.login-student {
+    margin-bottom: 2rem;
+    padding: 1rem;
+}
+
+.login-teacher {
+    padding: 1rem;
+}
+
+.student-form-main-wrapper h2{
+    margin-bottom: 0.5rem;
+}
+
+.student-form-main-wrapper p{
+    margin-bottom: 2rem;
+}
+
+.login-form label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.login-form input,
+.login-form textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border-radius: 0.8rem;
+    font-size: 1.1em;
+    font-family: 'Gilroy', sans-serif;     
+    resize: none;
+}
+
+.login-form input:focus,
+.login-form textarea:focus {
+    outline: none;
+    border-color: #F57C00;
+}
+
+.login-form button {
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    box-shadow: 0px 6px 0px white;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.teacher-form-main-wrapper h2{
+    margin-bottom: 0.5rem;
+}
+
+.teacher-form-main-wrapper p{
+    margin-bottom: 2rem;
+}
+
+/* 
+#front{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    min-height: 80vh;
+} */
+/* #beforeMoreInfo{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+} */
+/* #mainLine {
+    margin-bottom: 4rem;
+} */
+/* #mainLine h1{
+    font-weight: bold;
+    font-size: 4em;
+    text-align: center;
+} */
+/* #subLine p{
+    font-size: 1.3em;
+    font-weight: 600;
+    text-align: center;
+} */
+ #front {
+    /* border: 2px solid black; */
+    margin-top: 4.5rem;
+ }
+#getStarted{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#getStarted a{
+    background-color: white;
+    color: black;
+    padding: 1.2rem 2rem;
+    font-size: 1.5em;
+    text-decoration: none;
+    font-weight: normal;
+    border-radius: 4rem;
+    border: 2px solid black;
+    box-shadow: 0px 6px 0px black;
+}
+
+#getStarted a:hover{
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+#getStarted p{
+    font-weight: bold;
+}
+
+#aboutMain{
+    display: flex;
+    flex-direction: column;
+    padding: 2.5rem;
+    gap: 5rem;
+}
+#aboutFirst{
+    display: flex;
+    gap: 10%;
+}
+#aboutFirstLeft{
+    width: 50%;
+}
+
+#aboutFirstLeft h1{
+    font-size: 3em;
+    font-weight: bold;
+}
+#aboutFirstLeft p{
+    font-size: 1.2em;
+    font-weight: bold;
+}
+#aboutSecond{
+    display: flex;
+    gap: 10%;
+}
+#aboutFirstRight{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 60vh;
+    width: 30vw;
+}
+#aboutFirstRight img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+#aboutSecondRight{
+    width: 50%;
+}
+
+#aboutSecondRight h1{
+    font-size: 3em;
+    font-weight: bold;
+}
+#aboutSecondRight p{
+    font-size: 1.2em;
+    font-weight: bold;
+}
+#aboutSecondLeft{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 60vh;
+    width: 30vw;
+}
+#aboutSecondLeft img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+#beforeMoreInfoFeatures{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+#cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    width: 300px;
+    padding: 1rem;
+    border-radius: 2rem;
+    border: 3px solid black;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+    object-fit: contain;
+}
+
+@media (max-width: 768px) {
+    #cards {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
+
+.button{
+    background-color: black;
+    color: white;
+    padding: 1.2rem 2rem;
+    font-size: 1.5em;
+    text-decoration: none;
+    font-weight: normal;
+    border-radius: 4rem;
+    border: 2px solid white;
+    box-shadow: 0px 6px 0px white;
+}
+
+
+#navbarF{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2.5rem;
+    position: sticky;
+}
+
+#navbarF #logoDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+#navbarF #logoDiv h1{
+    font-family: 'GilroyBold';
+    font-weight: 900;
+}
+
+#navbarF #logoDiv div{
+    height: 8vh;
+    width: 4vw;
+    position: relative;
+}
+#navbarF #logoDiv div img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+#navbarF ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+}
+#navbarF ul li{
+    list-style: none;
+}
+#navbarF ul li a{
+    font-family: 'GilroyBold';
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    font-size: 1.1em;
+    padding: 1.2rem 2rem;
+    border-radius: 4rem;
+}
+#navbarF ul li a:hover{
+    background-color: black;
+    color: white;
+}
+
+.card img{
+    width: 50%;
+}
+
+.card p{
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+#frontFeatures{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10rem;
+}
+
+#joinNow {
+    background-color: black;
+    width: 100%;
+    padding: 4rem 2rem;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    border-radius: 3rem 3rem 0 0;
+    text-align: center;
+}
+
+#joinNow h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+#joinNow p {
+    font-size: 1.2em;
+    max-width: 800px;
+}
+
+#joinNow .button {
+    font-size: 1.5em;
+    padding: 1rem 2rem;
+}
+
+#loginBox {
+    font-size: 1em;
+    max-width: 600px;
+}
+
+@media (max-width: 768px) {
+    #joinNow {
+        padding: 3rem 1rem;
+        gap: 2rem;
+    }
+
+    #joinNow h1 {
+        font-size: 2em;
+    }
+
+    #joinNow p {
+        font-size: 1em;
+    }
+
+    #joinNow .button {
+        font-size: 1.2em;
+        padding: 0.8rem 1.5rem;
+    }
+
+    #loginBox {
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    #joinNow h1 {
+        font-size: 1.8em;
+    }
+
+    #joinNow p {
+        font-size: 0.9em;
+    }
+
+    #joinNow .button {
+        font-size: 1em;
+        padding: 0.7rem 1rem;
+    }
+}
+
+
+.button:hover{
+    background-color: white;
+    color: black;
+    font-weight: bold;
+}
+
+#moreInfo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+@keyframes upDown {
+    from{
+        transform: translateY(0px);
+    }
+    to{
+        transform: translateY(1.3rem);
+    }
+}
+
+#moreInfo p, i{
+    font-size: 1.2em;
+    text-transform: uppercase;
+    letter-spacing: .3rem;
+    font-weight: bold;
+}
+
+#moreInfo i{
+    animation: upDown;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+.custom-shape-divider-bottom-1757354004 {
+    position: absolute;
+    bottom: 8;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    transform: rotate(180deg);
+}
+
+.custom-shape-divider-bottom-1757354004 svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 87px;
+}
+
+.custom-shape-divider-bottom-1757354004 .shape-fill {
+    fill: #EDEAE6;
+}
+
+#middle{
+    background-color: #EDEAE6;
+    margin-top: 5rem;
+    height: 100vh;
+}
+
+#subLine2 p{
+    font-size: 1.3em;
+    font-weight: 600;
+    text-align: center;
+}
+
+#mainLine2 h1{
+    font-weight: bold;
+    font-size: 4em;
+    text-align: center;
+}
+#innerGetStarted{
+    display: flex;
+    justify-content: space-around;
+    gap: 7rem;
+    margin-top: 4rem;
+}
+#innerGetStarted >*{
+    height: 30vh;
+    width: 15vw;
+    position: relative;
+}
+#innerGetStarted div img{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+
+.innerDiv{
+    margin-top: 15rem;
+    text-align: center;
+}
+
+
+/* ============================= */
+/* 📱 Responsive Adjustments */
+/* ============================= */
+
+/* Tablets and below (<= 1024px) */
+@media (max-width: 1024px) {
+    #navbar {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1.5rem;
+    }
+
+    #navbar ul {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    #aboutFirst,
+    #aboutSecond {
+        flex-direction: column;
+        align-items: center;
+        gap: 3rem;
+    }
+
+    #aboutFirstLeft,
+    #aboutSecondRight,
+    #aboutFirstRight,
+    #aboutSecondLeft {
+        width: 100%;
+    }
+
+    #cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card {
+        width: 80%;
+        height: auto;
+    }
+
+    #innerGetStarted {
+        flex-wrap: wrap;
+        gap: 2rem;
+        justify-content: center;
+    }
+
+    #innerGetStarted > * {
+        width: 40%;
+        height: auto;
+    }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+    body {
+        font-size: 90%;
+    }
+
+    #navbar {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    #navbar #logoDiv div {
+        height: 6vh;
+        width: 12vw;
+    }
+
+    #mainLine h1,
+    #mainLine2 h1 {
+        font-size: 2.2em;
+    }
+
+    #subLine p,
+    #subLine2 p {
+        font-size: 1em;
+    }
+
+    #getStarted a {
+        font-size: 1.2em;
+        padding: 1rem 1.5rem;
+    }
+
+    #aboutFirst,
+    #aboutSecond {
+        flex-direction: column;
+    }
+
+    #aboutFirstLeft h1,
+    #aboutSecondRight h1 {
+        font-size: 2em;
+    }
+
+    #aboutFirstRight,
+    #aboutSecondLeft {
+        width: 90%;
+        height: auto;
+    }
+
+    #cards {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .card {
+        width: 90%;
+        height: auto;
+        padding: 2rem 1rem;
+    }
+
+    #joinNow {
+        height: auto;
+        padding: 2rem 1rem;
+        gap: 2rem;
+    }
+
+    #innerGetStarted {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    #innerGetStarted > * {
+        width: 80%;
+        height: auto;
+    }
+}
+
+/* Small Mobile (<= 480px) */
+@media (max-width: 480px) {
+    #navbar {
+        padding: 1rem;
+    }
+
+    #navbar ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    #navbar ul li a {
+        font-size: 0.9em;
+        padding: 0.8rem 1.2rem;
+    }
+
+    #mainLine h1,
+    #mainLine2 h1 {
+        font-size: 1.8em;
+    }
+
+    #subLine p,
+    #subLine2 p {
+        font-size: 0.9em;
+    }
+
+    .card {
+        width: 95%;
+    }
+
+    #joinNow h1 {
+        font-size: 1.8em;
+    }
+
+    #joinNow p {
+        font-size: 0.9em;
+    }
+
+    #innerGetStarted > * {
+        width: 95%;
+    }
+}
+
+/* Images auto-scale */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* Hamburger hidden on desktop */
+#hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;
+  height: 20px;
+  cursor: pointer;
+}
+#hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: black;
+  border-radius: 2px;
+}
+
+/* Mobile Navbar */
+@media (max-width: 768px) {
+  #hamburger {
+    display: flex;
+  }
+
+  #navbar ul {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: white;
+    padding: 1rem 0;
+    gap: 1rem;
+    text-align: center;
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  }
+
+  #navbar ul.active {
+    display: flex;
+  }
+
+  #navbar ul li a {
+    display: block;
+    width: 100%;
+  }
+}
+
+
+
+/* ============================
+   Mobile Responsive Fixes
+   ============================ */
+@media (max-width: 768px) {
+
+  /* General text scaling */
+  #mainLine h1,
+  #mainLine2 h1 {
+    font-size: 2em;
+  }
+
+  #subLine p,
+  #subLine2 p {
+    font-size: 1em;
+  }
+
+  /* Navbar */
+  #navbar, #navbarF {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  #navbar ul, 
+  #navbarF ul {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  /* Hero Section (index.html) */
+  #aboutFirst, #aboutSecond {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  #aboutFirstLeft, #aboutSecondRight {
+    width: 100%;
+    text-align: center;
+  }
+
+  #aboutFirstRight, #aboutSecondLeft {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+
+  #aboutFirstRight img,
+  #aboutSecondLeft img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    position: static; /* avoids overlap */
+  }
+
+    /* Cards Section */
+    #cards {
+        display: flex;
+        flex-wrap: flex;
+        gap: 2rem;
+    }
+
+    .card {
+        width: 90%;
+        height: auto;
+        padding: 2rem;
+    }
+
+    /* Features Join Section */
+    #joinNow {
+        height: auto;
+        padding: 2rem 1rem;
+        gap: 2rem;
+        border-radius: 2rem 2rem 0 0;
+    }
+
+    #joinNow h1 {
+        font-size: 2em;
+    }
+
+    /* About Page Fixes */
+    #aboutFirstRight, #aboutSecondLeft {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    #aboutFirstRight img,
+    #aboutSecondLeft img {
+        width: 100%;
+        height: auto;
+        position: relative;
+        object-fit: cover;
+    }
+
+  #aboutFirst, #aboutSecond {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #aboutFirstLeft, #aboutSecondRight {
+    width: 100%;
+  }
+
+  /* Inner Get Started icons */
+  #innerGetStarted {
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  #innerGetStarted > * {
+    width: 60%;
+    height: auto;
+  }
+
+  #innerGetStarted div img {
+    width: 100%;
+    height: auto;
+  }
+  #middle{
+    min-height: 250vh;
+}
+#getStarted p{
+    width: 50%;
+}
+#getStarted a{
+    font-weight: bold;
+}
+}
+
+
+/* /// CONTACT PAGE */
+
+#contactPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem 2rem;
+    gap: 3rem;
+    min-height: 80vh;
+    text-align: center;
+}
+
+#contactPage h1 {
+    font-size: 3em;
+    font-weight: bold;
+}
+
+#contactPage p {
+    font-size: 1.3em;
+    max-width: 800px;
+    font-weight: bold;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 40%;
+}
+
+#contactForm input,
+#contactForm textarea {
+    padding: 1rem;
+    font-size: 1.1em;
+    border-radius: 1rem;
+    border: 2px solid black;
+    font-family: 'Gilroy', sans-serif;
+    resize: none;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    outline: none;
+    border-color: #F57C00;
+}
+
+#contactForm .button {
+    background-color: black;
+    color: white;
+    padding: 1rem 2rem;
+    font-size: 1.5em;
+    text-decoration: none;
+    font-weight: normal;
+    border-radius: 4rem;
+    border: 2px solid white;
+    box-shadow: 0px 6px 0px white;
+    cursor: pointer;
+}
+
+#contactForm .button:hover {
+    background-color: white;
+    color: black;
+    font-weight: bold;
+}
+
+@media (max-width: 1024px) {
+    #contactForm {
+        width: 70%;
+    }
+}
+
+@media (max-width: 768px) {
+    #contactPage h1 {
+        font-size: 2.2em;
+    }
+
+    #contactPage p {
+        font-size: 1.1em;
+    }
+
+    #contactForm {
+        width: 90%;
+    }
+
+    #contactForm .button {
+        font-size: 1.2em;
+    }
+}
+
+@media (max-width: 480px) {
+    #contactPage h1 {
+        font-size: 1.8em;
+    }
+
+    #contactPage p {
+        font-size: 1em;
+    }
+
+    #contactForm input,
+    #contactForm textarea {
+        font-size: 1em;
+    }
+
+    #contactForm .button {
+        font-size: 1em;
+        padding: 0.8rem 1.5rem;
+    }
+}
+
+.login-btn{
+    background-color: black;
+    color: white;
+    padding: .8rem 2rem;
+    font-size: 1.5em;
+    text-decoration: none;
+    font-weight: normal;
+    border-radius: 4rem;
+    border: 2px solid white;
+    box-shadow: 0px 6px 0px white;
+}
+
+.login-modal {
+    padding: 4rem;
+}
+

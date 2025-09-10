@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: Gilroy;
+  src: url('/assets/fonts/gilroy-regular.ttf');
+}
+@font-face {
+  font-family: GilroyBold;
+  src: url('/assets/fonts/gilroy-bold.ttf');
+}
+
+* {
+  font-family: 'Gilroy', sans-serif;
+}
+
+.font-gilroy-bold {
+  font-family: 'GilroyBold', sans-serif;
+}
+
+*::selection {
+  color: white;
+  background-color: black;
+}
