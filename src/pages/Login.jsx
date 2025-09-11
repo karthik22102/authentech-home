@@ -10,7 +10,7 @@ export default function Login() {
     e.preventDefault();
 
     // Hardcoded credentials
-    const validEmail = "user@harsh@gmail.com";
+    const validEmail = "harsh@gmail.com";
     const validPassword = "password123";
 
     if (email === validEmail && password === validPassword) {
