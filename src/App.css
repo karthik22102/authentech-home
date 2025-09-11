@@ -167,6 +167,10 @@ body{
     font-weight: bold;
 }
 
+.innerDiv h2 {
+    font-family: GilroyBold;
+}
+
 #aboutMain{
     display: flex;
     flex-direction: column;

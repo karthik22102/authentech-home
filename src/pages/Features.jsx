@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router";
 
 const Features = () => {
   return (
@@ -6,7 +7,7 @@ const Features = () => {
       <section id="frontFeatures">
         <div id="beforeMoreInfoFeatures">
           <div id="mainLine">
-            <h1 className="font-gilroy-bold" style={{ fontSize: "3em" }}>
+            <h1 className="font-gilroy-bold mt-1" style={{ fontSize: "3em" }}>
               Our Features
             </h1>
           </div>
@@ -88,9 +89,9 @@ const Features = () => {
               AuthenTech experience.
             </p>
           </div>
-          <a href="/login" className="button">
-            Log In
-          </a>
+          <Link to="/login" className="button">
+            Login
+          </Link>
           <div id="loginBox">
             <div>
               <p>By proceeding, you will be redirected to the login page.</p>

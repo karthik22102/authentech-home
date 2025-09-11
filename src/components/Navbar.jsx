@@ -12,7 +12,7 @@ const Navbar = () => {
     <nav className="shadow-md z-50 navbar-container">
       <div className="mx-auto flex justify-between items-center p-6 px-12">
         {/* Logo and brand */}
-        <div className="flex items-center gap-4">
+        <Link className="flex items-center gap-4" to="/">
           <div className="h-16 w-16 relative">
             <img
               src="/assets/authetech logo.jpg"
@@ -21,7 +21,7 @@ const Navbar = () => {
             />
           </div>
           <h1 className="font-gilroy-bold text-2xl">AuthenTech</h1>
-        </div>
+        </Link>
 
         {/* Desktop Navigation */}
         <ul className="hidden md:flex gap-14">
