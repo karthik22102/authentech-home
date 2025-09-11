@@ -6,7 +6,9 @@ const Features = () => {
       <section id="frontFeatures">
         <div id="beforeMoreInfoFeatures">
           <div id="mainLine">
-            <h1 style={{ fontSize: "3em" }}>Our Features</h1>
+            <h1 className="font-gilroy-bold" style={{ fontSize: "3em" }}>
+              Our Features
+            </h1>
           </div>
           <div id="cards">
             <div className="card">

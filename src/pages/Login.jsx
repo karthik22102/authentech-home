@@ -76,7 +76,7 @@ const LoginPage = () => {
             <h2 className="text-3xl font-bold mb-2 text-center text-gray-800">
               Teacher Login
             </h2>
-            <p className="text-sm text-gray-500 mb-8 text-center">
+            <p className="text-sm text-gray-500 mb-8 font-gilroy-bold text-center">
               Please enter your credentials to log in.
             </p>
             <form className="login-form">
@@ -125,10 +125,17 @@ const LoginPage = () => {
       );
     } else {
       return (
-        <div className="flex-grow flex flex-col items-center justify-center gap-4 p-4">
-          <h1 className="text-4xl font-bold text-gray-800">
-            Your Root Page Content Here
+        <div className="flex-grow flex flex-col items-center justify-center gap-6 p-4 text-center">
+          <h1 className="text-4xl md:text-5xl font-bold text-gray-800">
+            Redefining <span className="text-orange-500">Attendance</span> With
+            <br />
+            Trust & Technology
           </h1>
+          <p className="text-lg md:text-xl text-gray-600 max-w-xl">
+            An automated attendance system with increased security and proxy
+            protection. Empowering institutions to manage attendance with
+            confidence.
+          </p>
           <button
             onClick={openModal}
             className="login-btn px-6 py-2 rounded-full font-medium transition-all duration-300 transform hover:scale-105 bg-white text-black hover:bg-gray-900 hover:text-white"
