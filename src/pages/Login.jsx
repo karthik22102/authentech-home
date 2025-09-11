@@ -18,7 +18,6 @@ export default function Login() {
       setError("");
 
       window.location.href = "https://authentechdash.netlify.app/";
-      redirect("https://authentechdash.netlify.app/");
       // You can redirect or show a success message here
     } else {
       alert("❌ Invalid credentials");
